@@ -1,5 +1,7 @@
 # AD Compass
 
+**ドキュメント一式 Version 1.0（最終版）**
+
 ## プロジェクト概要
 展示会案件を担当し、デザイナーからアートディレクター（AD）へと移行・兼任するユーザーが、案件進行において適切な「判断」と「相談」を行えるよう支援するプロセスガイド・プロダクトです。
 
@@ -45,7 +47,7 @@ AD-Compass/
 - [x] Requirement Definition
 - [x] User Story
 - [x] Screen Specification
-- [x] Detailed Specification (画面遷移ロジック・内部状態・状態更新規則の具体化)
+- [x] Detailed Specification (画面遷移ロジック・内部状態・状態更新規則の具体化。Version 1.0として確定)
 - [ ] Figma Make
 - [ ] User Test
 - [ ] Version2

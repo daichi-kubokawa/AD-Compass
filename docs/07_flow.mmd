@@ -1,7 +1,8 @@
+%% AD-Compass Version 1.0
 graph TD
     Start["S01: 案件一覧表示"] -->|案件を選択| ProcessCheck["S02: 現在工程の確認<br/>(判断事項・確認事項を表示)"]
     ProcessCheck --> SelfJudge["判断事項の実行<br/>(自分で決定・作業)"]
-    SelfJudge --> NeedsConsult{"このフェーズに<br/>相談ガイドがあるか?"}
+    SelfJudge --> NeedsConsult{"この工程に<br/>相談ガイドがあるか?"}
     NeedsConsult -->|Yes| ConsultPrep["S03: 相談ガイドを確認<br/>(相談先・伝える要点を確認)"]
     ConsultPrep --> ExternalComm["外部ツール(Teams等)で相談を実行"]
     ExternalComm --> MoveNext["「次の工程へ進む」を押下"]

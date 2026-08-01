@@ -1,4 +1,4 @@
-# 09. Figma Make Prompt
+# 09. Figma Make Prompt Version 1.0
 
 ## 本プロトタイプの位置づけ（重要）
 
