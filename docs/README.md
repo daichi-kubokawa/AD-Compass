@@ -1,6 +1,6 @@
 # AD-Compass Docs
 
-**Version 1.0（最終版）**
+**Version 2.0**
 
 このディレクトリには、AD-Compassプロジェクトの要件・設計・詳細仕様に関するドキュメント一式を格納しています。
 
@@ -16,8 +16,11 @@
 - `08_state.mmd`: Mermaid形式。展示会案件の標準的な状態遷移図（各遷移の意味をnoteで補足）。
 - `09_figma_make_prompt.md`: Figma Makeへ入力する専用プロンプト。
 - `10_screen_transition.mmd`: Mermaid形式。画面ID（S01〜S04）単位のUI遷移図（イベント・条件付き）。
-- `11_detailed_spec.md`: 開発詳細仕様書。画面遷移ロジック、内部状態・データモデル、画面ごとのイベント・状態更新規則、エッジケース、変更点と改善理由を定義。
+- `11_detailed_spec.md`: 開発詳細仕様書。画面遷移ロジック、内部状態・データモデル、画面ごとのイベント・状態更新規則、エッジケース、変更点と改善理由を定義。Version2よりVersion2プロトタイプの実装内容（完了案件閲覧、工程メモ等）を反映。
 - `12_stage_content.md`: 工程別の判断事項・確認事項・相談ガイドのサンプルコンテンツ（ドラフト・要検証）と振り返り固定設問。
+- `v2_planning.md`: Version2で対応するIssueのスコープ計画。Requirement Gap Reviewによる決定の反映も含む。
+
+このほか、Version1レビューおよびVersion2以降の改善プロセスの記録は `artifacts/09_Iteration/` 配下（`requirement_gap_review.md`等）を参照してください。
 
 ## 作成順
 

@@ -1,4 +1,4 @@
-%% AD-Compass Version 1.0
+%% AD-Compass Version 2.0（Version2でのボタン文言・完了案件の扱いの変更を反映。業務フローの構造自体は変更なし）
 graph TD
     Start["S01: 案件一覧表示"] -->|案件を選択| ProcessCheck["S02: 現在工程の確認<br/>(判断事項・確認事項を表示)"]
     ProcessCheck --> SelfJudge["判断事項の実行<br/>(自分で決定・作業)"]
@@ -10,4 +10,4 @@ graph TD
     MoveNext --> IsComplete{"最終工程(納品)まで<br/>完了したか?"}
     IsComplete -->|No: 次工程へ| ProcessCheck
     IsComplete -->|Yes: 自動遷移| Reflection["S04: 振り返りの実施"]
-    Reflection -->|「振り返りを完了する」押下| End["S01: 案件一覧へ戻る<br/>(対象案件は完了済みとして非表示)"]
+    Reflection -->|「案件を完了する」押下| End["S01: 案件一覧へ戻る<br/>(対象案件は「完了案件」セクションへ移動。読み取り専用で再閲覧可能)"]
