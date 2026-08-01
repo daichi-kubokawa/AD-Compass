@@ -1,0 +1,12 @@
+graph TD
+    Start["S01: 案件一覧表示"] -->|案件を選択| ProcessCheck["S02: 現在工程の確認<br/>(判断事項・確認事項を表示)"]
+    ProcessCheck --> SelfJudge["判断事項の実行<br/>(自分で決定・作業)"]
+    SelfJudge --> NeedsConsult{"このフェーズに<br/>相談ガイドがあるか?"}
+    NeedsConsult -->|Yes| ConsultPrep["S03: 相談ガイドを確認<br/>(相談先・伝える要点を確認)"]
+    ConsultPrep --> ExternalComm["外部ツール(Teams等)で相談を実行"]
+    ExternalComm --> MoveNext["「次の工程へ進む」を押下"]
+    NeedsConsult -->|No: 相談ガイドなし| MoveNext
+    MoveNext --> IsComplete{"最終工程(納品)まで<br/>完了したか?"}
+    IsComplete -->|No: 次工程へ| ProcessCheck
+    IsComplete -->|Yes: 自動遷移| Reflection["S04: 振り返りの実施"]
+    Reflection -->|「振り返りを完了する」押下| End["S01: 案件一覧へ戻る<br/>(対象案件は完了済みとして非表示)"]
